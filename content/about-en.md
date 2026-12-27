@@ -24,11 +24,11 @@ class="profile"
 <li class="resume-item">
 <div class="resume-row">
 <div class="resume-desc">
-Core Infrastructure Team
+Infrastructure Team
 </div>
 <div class="resume-appendix">
 <div class="resume-organization"></div>
-<div class="resume-date">Jun. 2025 ~ Present</div>
+<div class="resume-date">Jun. 2025 ~ now</div>
 </div>
 </div>
 <ul>
@@ -36,7 +36,7 @@ Core Infrastructure Team
 </ul>
 </li>
 </ul>
-<h3 class="subsection-header">ROK Air Force<small>(Cybersecurity Tech Officer)</small></h3>
+<h3 class="subsection-header">ROK Air Force<small>(Cyber Specialist Officer · Captain, Honorably Discharged)</small></h3>
 <ul class="resume-list">
 <li class="resume-item">
 <div class="resume-row">
@@ -49,13 +49,13 @@ OOOOOO
 </div>
 </div>
 <ul>
-<li><div>(Non-Disclosure Agreement)</div></li>
+<li><div>(Details withheld under security regulations)</div></li>
 </ul>
 </li>
 <li class="resume-item">
 <div class="resume-row">
 <div class="resume-desc">
-Airforce Information System Management Group
+ROKAF Information Systems Management Group
 </div>
 <div class="resume-appendix">
 <div class="resume-organization"></div>
@@ -63,10 +63,10 @@ Airforce Information System Management Group
 </div>
 </div>
 <ul>
-<li><div>CERT(Computer Emergency Response Team) for Airforce Headquarter</div></li>
-<li><div>Conducted penetration testing and cybersecurity assessments on internal IT systems</div></li>
-<li><div>Identified the impact scope of critical vulnerabilities(e.g. log4j) on the Airforce and supported initial response</div></li>
-<li><div>Performed security audits and compliance checks on systems, personnel, and management regulations</div></li>
+<li><div>Served on the Computer Emergency Response Team (CERT) for ROKAF Headquarters and subordinate units</div></li>
+<li><div>Conducted penetration testing and cybersecurity assessments of internal IT systems</div></li>
+<li><div>Assessed ROKAF-wide exposure to critical vulnerabilities such as Log4j and supported initial response</div></li>
+<li><div>Conducted security audits and compliance reviews of systems, personnel, and internal policies</div></li>
 </ul>
 </li>
 <li class="resume-item">
@@ -80,7 +80,7 @@ Agency for Defense Development(ADD)
 </div>
 </div>
 <ul>
-<li><div>Performed research projects in cybersecurity</div></li>
+<li><div>Conducted cybersecurity research projects</div></li>
 <li><div>Developed a cyber threat prediction model based on the MITRE ATT&CK framework</div></li>
 </ul>
 </li>
@@ -116,7 +116,7 @@ Korea University, School of Cybersecurity (M.S./Ph.D. Student)
 </div>
 </div>
 <ul>
-<li><div>High School, graduated Summa Cum Laude in Informatics</div></li>
+<li><div>High School, graduated with Highest Honors in Informatics</div></li>
 <li><div>KAIST Honor's Program</div></li>
 </ul>
 </li>
@@ -126,7 +126,7 @@ Korea University, School of Cybersecurity (M.S./Ph.D. Student)
 <li class="resume-item">
 <div class="resume-row">
 <div class="resume-desc">
-KITRI WhiteHat School <strong>Mentor</strong>
+KISA WhiteHat School <strong>Mentor</strong>
 </div>
 <div class="resume-appendix">
 <div class="resume-organization"></div>
@@ -186,157 +186,42 @@ KITRI Best of the Best Program
 </li>
 </ul>
 <h2 class="section-header">Awards & Contests</h2>
-<h3 class="subsection-header">Algorithm</h3>
-<ul class="resume-list">
-<li class="resume-item">
-<div class="resume-row">
-<div class="resume-desc">
-Samsung Collegiate Programming Cup(SCPC)
-</div>
-<div class="resume-appendix">
-<div class="resume-organization">|Samsung Electronics</div>
-<div class="resume-date">2023, 2017</div>
-</div>
-</div>
-<ul>
-<li> <strong>5th Prize</strong><small>(2023)</small>,
-<strong>4th Prize</strong><small>(2017)</small>
-</li>
-</ul>
-</li>
-<li class="resume-item">
-<div class="resume-row">
-<div class="resume-desc">
-HYUNDAI MOBIS Algorithm Contest
-</div>
-<div class="resume-appendix">
-<div class="resume-organization">|Hyundai MOBIS</div>
-<div class="resume-date">2022, 2021</div>
-</div>
-</div>
-<ul>
-<li><strong>Bronze Prize(3rd place)</strong><small>(2022)</small>,
-<strong>5th Prize</strong><small>(2021)</small>
-</li>
-</ul>
-</li>
-<li class="resume-item">
-<div class="resume-row">
-<div class="resume-desc">
-Woori Coding Festival (Senior Div.) <strong>3rd place</strong>
-</div>
-<div class="resume-appendix">
-<div class="resume-organization">|Woori FIS</div>
-<div class="resume-date">2023</div>
-</div>
-</div>
-</li>
-<li class="resume-item">
-<div class="resume-row">
-<div class="resume-desc">
-Military Coding Competition
-</div>
-<div class="resume-appendix">
-<div class="resume-organization">|OSAM</div>
-<div class="resume-date">2022, 2020</div>
-</div>
-</div>
-<ul>
-<li><strong>3rd</strong><small>(2022)</small>,
-<strong>3rd</strong><small>(2020)</small>
-</li>
-</ul>
-</li>
-<li class="resume-item">
-<div class="resume-row">
-<div class="resume-desc">
-BRANDI Codename B <strong>2nd place</strong>
-</div>
-<div class="resume-appendix">
-<div class="resume-organization">|BRANDI</div>
-<div class="resume-date">2020</div>
-</div>
-</div>
-</li>
-<li class="resume-item">
-<div class="resume-row">
-<div class="resume-desc">
-EDAILY Coding Challenge (Senior Div.) <strong>Top Prize</strong>
-</div>
-<div class="resume-appendix">
-<div class="resume-organization">|EDAILY</div>
-<div class="resume-date">2018</div>
-</div>
-</div>
-</li>
-<li class="resume-item">
-<div class="resume-row">
-<div class="resume-desc">
-Korean Collegiate Programming Competition <strong>Silver Prize</strong> <i>(Team: asdf)</i>
-</div>
-<div class="resume-appendix">
-<div class="resume-organization">|MSIT</div>
-<div class="resume-date">2017</div>
-</div>
-</div>
-</li>
-<li class="resume-item">
-<div>ACM International Collegiate Programming Contest(ICPC)</div>
-<ul>
-<li>
-<div class="resume-row">
-<div class="resume-desc">
-2017 Asia Ho Chi Minh City Regional Contest,
-<strong>Third Prize</strong> <i>(Team: asdf)</i>
-</div>
-<div class="resume-appendix">
-<div class="resume-organization"></div>
-<div class="resume-date">2017</div>
-</div>
-</div>
-</li>
-<li>
-<div class="resume-row">
-<div class="resume-desc">
-2017 Asia Daejeon Regional Contest, <strong>3rd</strong> place
-<i>(Team: asdf)</i>
-</div>
-<div class="resume-appendix">
-<div class="resume-organization"></div>
-<div class="resume-date">2017</div>
-</div>
-</div>
-<ul>
-<li> <b>* Advanced to 2018 ICPC World Finals</b><small>(Not participated due to Military Service)</small> </li>
-</ul>
-</li>
-<li>
-<div class="resume-row">
-<div class="resume-desc">
-2016 Asia Daejeon Regional Contest, <strong>11th</strong> place
-<i>(Team: PUUUNGSEON)</i>
-</div>
-<div class="resume-appendix">
-<div class="resume-organization"></div>
-<div class="resume-date">2016</div>
-</div>
-</div>
-</li>
-</ul>
-</li>
-</ul>
 <h3 class="subsection-header">Security</h3>
 <ul class="resume-list">
 <li class="resume-item">
 <div class="resume-row">
 <div class="resume-desc">
-<strong>DEFCON CTF 32 Final, 9th place</strong> <i>(Team: Cold Fusion)</i>
+DEFCON CTF
 </div>
 <div class="resume-appendix">
 <div class="resume-organization">|DEFCON</div>
+<div class="resume-date">2026, 2024</div>
+</div>
+</div>
+<ul>
+<li>
+<div class="resume-row">
+<div class="resume-desc">
+DEFCON CTF 34 Final, <strong>12th place</strong> <i>(Team: D0kdo)</i>
+</div>
+<div class="resume-appendix">
+<div class="resume-organization"></div>
+<div class="resume-date">2026</div>
+</div>
+</div>
+</li>
+<li>
+<div class="resume-row">
+<div class="resume-desc">
+DEFCON CTF 32 Final, <strong>9th place</strong> <i>(Team: Cold Fusion)</i>
+</div>
+<div class="resume-appendix">
+<div class="resume-organization"></div>
 <div class="resume-date">2024</div>
 </div>
 </div>
+</li>
+</ul>
 </li>
 <li class="resume-item">
 <div class="resume-row">
@@ -349,7 +234,7 @@ CCE Cyber Conflict Exercise
 </div>
 </div>
 <ul>
-<li><strong>Public Section, 4th</strong><small>(2024)</small>,
+<li><strong>Public Sector, 4th</strong><small>(2024)</small>,
 <strong>7th</strong><small>(2023)</small>,
 <strong>4th</strong><small>(2022)</small>,
 <strong>5th</strong><small>(2021)</small>
@@ -367,7 +252,7 @@ WhiteHat Contest
 </div>
 </div>
 <ul>
-<li><strong>Military Section, 3rd</strong><small>(2024)</small>,
+<li><strong>Defense Track, 3rd</strong><small>(2024)</small>,
 <strong>2nd</strong><small>(2022)</small>,
 <strong>5th</strong><small>(2021)</small>
 </li>
@@ -384,7 +269,7 @@ Digital Forensic Challenge
 </div>
 </div>
 <ul>
-<li><strong>Participation Prize</strong><small>(2022)</small>,
+<li><strong>Honorable Mention</strong><small>(2022)</small>,
 <strong>Excellence Prize</strong><small>(2021)</small>
 </li>
 </ul>
@@ -403,10 +288,10 @@ Military Cybersecurity Competition <strong>Excellence Prize(2nd place)</strong>
 <li class="resume-item">
 <div class="resume-row">
 <div class="resume-desc">
-Airforce Cyber Warrior Contest <strong>Top Prize</strong>
+Air Force Cyber Warrior Contest <strong>Top Prize</strong>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|ROK Airforce</div>
+<div class="resume-organization">|ROK Air Force</div>
 <div class="resume-date">2021</div>
 </div>
 </div>
@@ -456,11 +341,150 @@ National Crypto Contest
 <li class="resume-item">
 <div class="resume-row">
 <div class="resume-desc">
-Army Hacking Defence Contest <strong>Participation Prize</strong>
+Army Hacking Defense Contest <strong>Honorable Mention</strong>
 </div>
 <div class="resume-appendix">
 <div class="resume-organization">|ROK Army</div>
 <div class="resume-date">2015</div>
+</div>
+</div>
+</li>
+</ul>
+<h3 class="subsection-header">Algorithm</h3>
+<ul class="resume-list">
+<li class="resume-item">
+<div>ACM International Collegiate Programming Contest(ICPC)</div>
+<ul>
+<li>
+<div class="resume-row">
+<div class="resume-desc">
+2017 Asia Ho Chi Minh City Regional Contest,
+<strong>Third Prize</strong> <i>(Team: asdf)</i>
+</div>
+<div class="resume-appendix">
+<div class="resume-organization"></div>
+<div class="resume-date">2017</div>
+</div>
+</div>
+</li>
+<li>
+<div class="resume-row">
+<div class="resume-desc">
+2017 Asia Daejeon Regional Contest, <strong>3rd</strong> place
+<i>(Team: asdf)</i>
+</div>
+<div class="resume-appendix">
+<div class="resume-organization"></div>
+<div class="resume-date">2017</div>
+</div>
+</div>
+<ul>
+<li> <b>* Advanced to 2018 ICPC World Finals</b><small>(Not participated due to Military Service)</small> </li>
+</ul>
+</li>
+<li>
+<div class="resume-row">
+<div class="resume-desc">
+2016 Asia Daejeon Regional Contest, <strong>11th</strong> place
+<i>(Team: PUUUNGSEON)</i>
+</div>
+<div class="resume-appendix">
+<div class="resume-organization"></div>
+<div class="resume-date">2016</div>
+</div>
+</div>
+</li>
+</ul>
+</li>
+<li class="resume-item">
+<div class="resume-row">
+<div class="resume-desc">
+Samsung Collegiate Programming Cup(SCPC)
+</div>
+<div class="resume-appendix">
+<div class="resume-organization">|Samsung Electronics</div>
+<div class="resume-date">2023, 2017</div>
+</div>
+</div>
+<ul>
+<li> <strong>5th Prize</strong><small>(2023)</small>,
+<strong>4th Prize</strong><small>(2017)</small>
+</li>
+</ul>
+</li>
+<li class="resume-item">
+<div class="resume-row">
+<div class="resume-desc">
+Woori Coding Festival (General Div.) <strong>3rd place</strong>
+</div>
+<div class="resume-appendix">
+<div class="resume-organization">|Woori FIS</div>
+<div class="resume-date">2023</div>
+</div>
+</div>
+</li>
+<li class="resume-item">
+<div class="resume-row">
+<div class="resume-desc">
+HYUNDAI MOBIS Algorithm Contest
+</div>
+<div class="resume-appendix">
+<div class="resume-organization">|Hyundai MOBIS</div>
+<div class="resume-date">2022, 2021</div>
+</div>
+</div>
+<ul>
+<li><strong>Bronze Prize(3rd place)</strong><small>(2022)</small>,
+<strong>5th Prize</strong><small>(2021)</small>
+</li>
+</ul>
+</li>
+<li class="resume-item">
+<div class="resume-row">
+<div class="resume-desc">
+Military Coding Competition
+</div>
+<div class="resume-appendix">
+<div class="resume-organization">|OSAM</div>
+<div class="resume-date">2022, 2020</div>
+</div>
+</div>
+<ul>
+<li><strong>3rd</strong><small>(2022)</small>,
+<strong>3rd</strong><small>(2020)</small>
+</li>
+</ul>
+</li>
+<li class="resume-item">
+<div class="resume-row">
+<div class="resume-desc">
+BRANDI Codename B <strong>2nd place</strong>
+</div>
+<div class="resume-appendix">
+<div class="resume-organization">|BRANDI</div>
+<div class="resume-date">2020</div>
+</div>
+</div>
+</li>
+<li class="resume-item">
+<div class="resume-row">
+<div class="resume-desc">
+EDAILY Coding Challenge (General Div.) <strong>Grand Prize</strong>
+</div>
+<div class="resume-appendix">
+<div class="resume-organization">|EDAILY</div>
+<div class="resume-date">2018</div>
+</div>
+</div>
+</li>
+<li class="resume-item">
+<div class="resume-row">
+<div class="resume-desc">
+Korean Collegiate Programming Competition <strong>Silver Prize</strong> <i>(Team: asdf)</i>
+</div>
+<div class="resume-appendix">
+<div class="resume-organization">|MSIT</div>
+<div class="resume-date">2017</div>
 </div>
 </div>
 </li>
@@ -518,6 +542,17 @@ Military Cyber Talpiot Hackathon <strong>Top Prize</strong>
 <h2 class="section-header">Research</h2>
 <h3 class="subsection-header">Paper</h3>
 <ul class="resume-list">
+<li class="resume-item">
+<em>
+SpaceProtoNet: Revealing Unknown Protocols' Origin in Space Communications.
+</em>
+(Electronics Letters, 2026, SCIE, 1st Author)
+<a
+href="https://doi.org/10.1049/ell2.70675"
+target="_blank"
+>🔗</a
+>
+</li>
 <li class="resume-item">
 <em>
 I'm Listening to your Location! Inferring User Location with Acoustic Side

@@ -25,11 +25,11 @@ class="profile"
 <li class="resume-item">
 <div class="resume-row">
 <div class="resume-desc">
-Core Infrastructure
+Infrastructure Team
 </div>
 <div class="resume-appendix">
 <div class="resume-organization"></div>
-<div class="resume-date">Jun. 2025 ~ Present</div>
+<div class="resume-date">Jun. 2025 ~ now</div>
 </div>
 </div>
 <ul>
@@ -37,7 +37,7 @@ Core Infrastructure
 </ul>
 </li>
 </ul>
-<h3 class="subsection-header">대한민국 공군<small>(사이버전문사관)</small></h3>
+<h3 class="subsection-header">대한민국 공군<small>(사이버전문사관 · 대위 전역)</small></h3>
 <ul class="resume-list">
 <li class="resume-item">
 <div class="resume-row">
@@ -64,7 +64,7 @@ OOOOOO
 </div>
 </div>
 <ul>
-<li><div>공군본부 및 직할부대 대상 CERT(침해사고대응팀)</div></li>
+<li><div>공군본부 및 직할부대 대상 CERT(침해사고대응팀) 업무 수행</div></li>
 <li><div>내부 IT시스템에 대한 모의해킹 및 사이버보안 점검 수행</div></li>
 <li><div>log4j등 주요 취약점 대상 공군 영향범위 식별 및 초기대응 지원</div></li>
 <li><div>시스템 및 인원, 관리규정에 대한 보안감사 컴플라이언스 수행</div></li>
@@ -81,7 +81,7 @@ OOOOOO
 </div>
 </div>
 <ul>
-<li><div>사이버보안 연구프로젝트 진행</div></li>
+<li><div>사이버보안 연구프로젝트 수행</div></li>
 <li><div>MITRE ATT&CK 프레임워크 기반 사이버위협 예측모델 개발</div></li>
 </ul>
 </li>
@@ -128,7 +128,7 @@ OOOOOO
 <li class="resume-item">
 <div class="resume-row">
 <div class="resume-desc">
-KITRI 화이트햇 스쿨 <strong>멘토</strong>
+KISA 화이트햇 스쿨 <strong>멘토</strong>
 </div>
 <div class="resume-appendix">
 <div class="resume-organization"></div>
@@ -191,157 +191,42 @@ KITRI 차세대 보안리더 양성 프로그램(Best of the Best) 5기 수료
 </li>
 </ul>
 <h2 class="section-header">Awards & Contests</h2>
-<h3 class="subsection-header">Algorithm</h3>
-<ul class="resume-list">
-<li class="resume-item">
-<div class="resume-row">
-<div class="resume-desc">
-삼성 대학(원)생 프로그래밍 경진대회(SCPC)
-</div>
-<div class="resume-appendix">
-<div class="resume-organization">|삼성전자</div>
-<div class="resume-date">2023, 2017</div>
-</div>
-</div>
-<ul>
-<li> <strong>5등상</strong><small>(2023)</small>,
-<strong>4등상</strong><small>(2017)</small>
-</li>
-</ul>
-</li>
-<li class="resume-item">
-<div class="resume-row">
-<div class="resume-desc">
-현대모비스(MOBIS) 알고리즘 경진대회
-</div>
-<div class="resume-appendix">
-<div class="resume-organization">|현대모비스</div>
-<div class="resume-date">2022, 2021</div>
-</div>
-</div>
-<ul>
-<li><strong>동상(3위)</strong><small>(2022)</small>,
-<strong>5등상</strong><small>(2021)</small>
-</li>
-</ul>
-</li>
-<li class="resume-item">
-<div class="resume-row">
-<div class="resume-desc">
-Woori 코딩 페스티벌 성인부 <strong>장려상(3위)</strong>
-</div>
-<div class="resume-appendix">
-<div class="resume-organization">|우리FIS</div>
-<div class="resume-date">2023</div>
-</div>
-</div>
-</li>
-<li class="resume-item">
-<div class="resume-row">
-<div class="resume-desc">
-군장병 코딩경진대회
-</div>
-<div class="resume-appendix">
-<div class="resume-organization">|국방오픈소스아카데미</div>
-<div class="resume-date">2022, 2020</div>
-</div>
-</div>
-<ul>
-<li><strong>3위</strong><small>(2022)</small>,
-<strong>3위</strong><small>(2020)</small>
-</li>
-</ul>
-</li>
-<li class="resume-item">
-<div class="resume-row">
-<div class="resume-desc">
-브랜디 코딩대회 코드네임 B <strong>2등상</strong>
-</div>
-<div class="resume-appendix">
-<div class="resume-organization">|BRANDI</div>
-<div class="resume-date">2020</div>
-</div>
-</div>
-</li>
-<li class="resume-item">
-<div class="resume-row">
-<div class="resume-desc">
-이데일리 Coding Challenge 성인부 <strong>대상</strong>
-</div>
-<div class="resume-appendix">
-<div class="resume-organization">|EDAILY</div>
-<div class="resume-date">2018</div>
-</div>
-</div>
-</li>
-<li class="resume-item">
-<div class="resume-row">
-<div class="resume-desc">
-한국 대학생 프로그래밍 경시대회 <strong>은상</strong> <i>(Team: asdf)</i>
-</div>
-<div class="resume-appendix">
-<div class="resume-organization">|과학기술정보통신부</div>
-<div class="resume-date">2017</div>
-</div>
-</div>
-</li>
-<li class="resume-item">
-<div>ACM 대학생 프로그래밍 경시대회(ICPC)</div>
-<ul>
-<li>
-<div class="resume-row">
-<div class="resume-desc">
-2017 Asia Ho Chi Minh City Regional Contest,
-<strong>Third Prize</strong> <i>(Team: asdf)</i>
-</div>
-<div class="resume-appendix">
-<div class="resume-organization"></div>
-<div class="resume-date">2017</div>
-</div>
-</div>
-</li>
-<li>
-<div class="resume-row">
-<div class="resume-desc">
-2017 Asia Daejeon Regional Contest, <strong>3rd</strong> place
-<i>(Team: asdf)</i>
-</div>
-<div class="resume-appendix">
-<div class="resume-organization"></div>
-<div class="resume-date">2017</div>
-</div>
-</div>
-<ul>
-<li> <b>* 2018 ICPC World Finals 진출권 획득</b><small>(군복무 문제로 미참여)</small> </li>
-</ul>
-</li>
-<li>
-<div class="resume-row">
-<div class="resume-desc">
-2016 Asia Daejeon Regional Contest, <strong>11th</strong> place
-<i>(Team: PUUUNGSEON)</i>
-</div>
-<div class="resume-appendix">
-<div class="resume-organization"></div>
-<div class="resume-date">2016</div>
-</div>
-</div>
-</li>
-</ul>
-</li>
-</ul>
 <h3 class="subsection-header">Security</h3>
 <ul class="resume-list">
 <li class="resume-item">
 <div class="resume-row">
 <div class="resume-desc">
-<strong>DEFCON CTF 32 Final, 9위</strong> <i>(Team: Cold Fusion)</i>
+DEFCON CTF
 </div>
 <div class="resume-appendix">
 <div class="resume-organization">|DEFCON</div>
+<div class="resume-date">2026, 2024</div>
+</div>
+</div>
+<ul>
+<li>
+<div class="resume-row">
+<div class="resume-desc">
+DEFCON CTF 34 Final, <strong>12위</strong> <i>(Team: D0kdo)</i>
+</div>
+<div class="resume-appendix">
+<div class="resume-organization"></div>
+<div class="resume-date">2026</div>
+</div>
+</div>
+</li>
+<li>
+<div class="resume-row">
+<div class="resume-desc">
+DEFCON CTF 32 Final, <strong>9위</strong> <i>(Team: Cold Fusion)</i>
+</div>
+<div class="resume-appendix">
+<div class="resume-organization"></div>
 <div class="resume-date">2024</div>
 </div>
 </div>
+</li>
+</ul>
 </li>
 <li class="resume-item">
 <div class="resume-row">
@@ -468,6 +353,145 @@ Woori 코딩 페스티벌 성인부 <strong>장려상(3위)</strong>
 </div>
 </li>
 </ul>
+<h3 class="subsection-header">Algorithm</h3>
+<ul class="resume-list">
+<li class="resume-item">
+<div>ACM 대학생 프로그래밍 경시대회(ICPC)</div>
+<ul>
+<li>
+<div class="resume-row">
+<div class="resume-desc">
+2017 Asia Ho Chi Minh City Regional Contest,
+<strong>Third Prize</strong> <i>(Team: asdf)</i>
+</div>
+<div class="resume-appendix">
+<div class="resume-organization"></div>
+<div class="resume-date">2017</div>
+</div>
+</div>
+</li>
+<li>
+<div class="resume-row">
+<div class="resume-desc">
+2017 Asia Daejeon Regional Contest, <strong>3rd</strong> place
+<i>(Team: asdf)</i>
+</div>
+<div class="resume-appendix">
+<div class="resume-organization"></div>
+<div class="resume-date">2017</div>
+</div>
+</div>
+<ul>
+<li> <b>* 2018 ICPC World Finals 진출권 획득</b><small>(군복무 문제로 미참여)</small> </li>
+</ul>
+</li>
+<li>
+<div class="resume-row">
+<div class="resume-desc">
+2016 Asia Daejeon Regional Contest, <strong>11th</strong> place
+<i>(Team: PUUUNGSEON)</i>
+</div>
+<div class="resume-appendix">
+<div class="resume-organization"></div>
+<div class="resume-date">2016</div>
+</div>
+</div>
+</li>
+</ul>
+</li>
+<li class="resume-item">
+<div class="resume-row">
+<div class="resume-desc">
+삼성 대학(원)생 프로그래밍 경진대회(SCPC)
+</div>
+<div class="resume-appendix">
+<div class="resume-organization">|삼성전자</div>
+<div class="resume-date">2023, 2017</div>
+</div>
+</div>
+<ul>
+<li> <strong>5등상</strong><small>(2023)</small>,
+<strong>4등상</strong><small>(2017)</small>
+</li>
+</ul>
+</li>
+<li class="resume-item">
+<div class="resume-row">
+<div class="resume-desc">
+Woori 코딩 페스티벌 성인부 <strong>장려상(3위)</strong>
+</div>
+<div class="resume-appendix">
+<div class="resume-organization">|우리FIS</div>
+<div class="resume-date">2023</div>
+</div>
+</div>
+</li>
+<li class="resume-item">
+<div class="resume-row">
+<div class="resume-desc">
+현대모비스(MOBIS) 알고리즘 경진대회
+</div>
+<div class="resume-appendix">
+<div class="resume-organization">|현대모비스</div>
+<div class="resume-date">2022, 2021</div>
+</div>
+</div>
+<ul>
+<li><strong>동상(3위)</strong><small>(2022)</small>,
+<strong>5등상</strong><small>(2021)</small>
+</li>
+</ul>
+</li>
+<li class="resume-item">
+<div class="resume-row">
+<div class="resume-desc">
+군장병 코딩경진대회
+</div>
+<div class="resume-appendix">
+<div class="resume-organization">|국방오픈소스아카데미</div>
+<div class="resume-date">2022, 2020</div>
+</div>
+</div>
+<ul>
+<li><strong>3위</strong><small>(2022)</small>,
+<strong>3위</strong><small>(2020)</small>
+</li>
+</ul>
+</li>
+<li class="resume-item">
+<div class="resume-row">
+<div class="resume-desc">
+브랜디 코딩대회 코드네임 B <strong>2등상</strong>
+</div>
+<div class="resume-appendix">
+<div class="resume-organization">|BRANDI</div>
+<div class="resume-date">2020</div>
+</div>
+</div>
+</li>
+<li class="resume-item">
+<div class="resume-row">
+<div class="resume-desc">
+이데일리 Coding Challenge 성인부 <strong>대상</strong>
+</div>
+<div class="resume-appendix">
+<div class="resume-organization">|EDAILY</div>
+<div class="resume-date">2018</div>
+</div>
+</div>
+</li>
+<li class="resume-item">
+<div class="resume-row">
+<div class="resume-desc">
+한국 대학생 프로그래밍 경시대회 <strong>은상</strong> <i>(Team: asdf)</i>
+</div>
+<div class="resume-appendix">
+<div class="resume-organization">|과학기술정보통신부</div>
+<div class="resume-date">2017</div>
+</div>
+</div>
+</li>
+</ul>
 <h3 class="subsection-header">Others</h3>
 <ul class="resume-list">
 <li class="resume-item">
@@ -507,6 +531,17 @@ MAICON 국방 AI 경진대회 <strong>우수상</strong>
 <h2 class="section-header">Research</h2>
 <h3 class="subsection-header">Paper</h3>
 <ul class="resume-list">
+<li class="resume-item">
+<em>
+SpaceProtoNet: Revealing Unknown Protocols' Origin in Space Communications.
+</em>
+(Electronics Letters, 2026, SCIE, 1st Author)
+<a
+href="https://doi.org/10.1049/ell2.70675"
+target="_blank"
+>🔗</a
+>
+</li>
 <li class="resume-item">
 <em>
 I'm Listening to your Location! Inferring User Location with Acoustic Side
