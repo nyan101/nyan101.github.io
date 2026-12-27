@@ -194,7 +194,7 @@ KITRI Best of the Best Program
 DEFCON CTF
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|DEFCON</div>
+<div class="resume-organization">DEFCON</div>
 <div class="resume-date">2026, 2024</div>
 </div>
 </div>
@@ -229,7 +229,7 @@ DEFCON CTF 32 Final, <strong>9th place</strong> <i>(Team: Cold Fusion)</i>
 CCE Cyber Conflict Exercise
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|NIS, NSR</div>
+<div class="resume-organization">NIS, NSR</div>
 <div class="resume-date">2024, 2023, 2022, 2021</div>
 </div>
 </div>
@@ -247,7 +247,7 @@ CCE Cyber Conflict Exercise
 WhiteHat Contest
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|MND, COC</div>
+<div class="resume-organization">MND, COC</div>
 <div class="resume-date">2024, 2022, 2021</div>
 </div>
 </div>
@@ -264,7 +264,7 @@ WhiteHat Contest
 Digital Forensic Challenge
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|KIISC</div>
+<div class="resume-organization">KIISC</div>
 <div class="resume-date">2022, 2021</div>
 </div>
 </div>
@@ -280,7 +280,7 @@ Digital Forensic Challenge
 Military Cybersecurity Competition <strong>Excellence Prize(2nd place)</strong>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|MND, DCC</div>
+<div class="resume-organization">MND, DCC</div>
 <div class="resume-date">2022</div>
 </div>
 </div>
@@ -291,7 +291,7 @@ Military Cybersecurity Competition <strong>Excellence Prize(2nd place)</strong>
 Air Force Cyber Warrior Contest <strong>Top Prize</strong>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|ROK Air Force</div>
+<div class="resume-organization">ROK Air Force</div>
 <div class="resume-date">2021</div>
 </div>
 </div>
@@ -303,7 +303,7 @@ Air Force Cyber Warrior Contest <strong>Top Prize</strong>
 2020 암호분석경진대회 일반부 <strong>우수상</strong>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|국방암호기술특화연구센터</div>
+<div class="resume-organization">국방암호기술특화연구센터</div>
 <div class="resume-date">Oct. 2020</div>
 </div>
 </div>
@@ -314,7 +314,7 @@ Air Force Cyber Warrior Contest <strong>Top Prize</strong>
 2020 부채널분석경진대회 일반부 <strong>최우수상</strong>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|ETRI, NSR</div>
+<div class="resume-organization">ETRI, NSR</div>
 <div class="resume-date">Oct. 2020</div>
 </div>
 </div>
@@ -326,7 +326,7 @@ Air Force Cyber Warrior Contest <strong>Top Prize</strong>
 National Crypto Contest
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|KISA, NSR</div>
+<div class="resume-organization">KISA, NSR</div>
 <div class="resume-date">2015, 2014, 2013, 2012</div>
 </div>
 </div>
@@ -344,7 +344,7 @@ National Crypto Contest
 Army Hacking Defense Contest <strong>Honorable Mention</strong>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|ROK Army</div>
+<div class="resume-organization">ROK Army</div>
 <div class="resume-date">2015</div>
 </div>
 </div>
@@ -402,7 +402,7 @@ Army Hacking Defense Contest <strong>Honorable Mention</strong>
 Samsung Collegiate Programming Cup(SCPC)
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|Samsung Electronics</div>
+<div class="resume-organization">Samsung Electronics</div>
 <div class="resume-date">2023, 2017</div>
 </div>
 </div>
@@ -418,7 +418,7 @@ Samsung Collegiate Programming Cup(SCPC)
 Woori Coding Festival (General Div.) <strong>3rd place</strong>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|Woori FIS</div>
+<div class="resume-organization">Woori FIS</div>
 <div class="resume-date">2023</div>
 </div>
 </div>
@@ -429,7 +429,7 @@ Woori Coding Festival (General Div.) <strong>3rd place</strong>
 HYUNDAI MOBIS Algorithm Contest
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|Hyundai MOBIS</div>
+<div class="resume-organization">Hyundai MOBIS</div>
 <div class="resume-date">2022, 2021</div>
 </div>
 </div>
@@ -445,7 +445,7 @@ HYUNDAI MOBIS Algorithm Contest
 Military Coding Competition
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|OSAM</div>
+<div class="resume-organization">OSAM</div>
 <div class="resume-date">2022, 2020</div>
 </div>
 </div>
@@ -461,7 +461,7 @@ Military Coding Competition
 BRANDI Codename B <strong>2nd place</strong>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|BRANDI</div>
+<div class="resume-organization">BRANDI</div>
 <div class="resume-date">2020</div>
 </div>
 </div>
@@ -472,7 +472,7 @@ BRANDI Codename B <strong>2nd place</strong>
 EDAILY Coding Challenge (General Div.) <strong>Grand Prize</strong>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|EDAILY</div>
+<div class="resume-organization">EDAILY</div>
 <div class="resume-date">2018</div>
 </div>
 </div>
@@ -483,7 +483,7 @@ EDAILY Coding Challenge (General Div.) <strong>Grand Prize</strong>
 Korean Collegiate Programming Competition <strong>Silver Prize</strong> <i>(Team: asdf)</i>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|MSIT</div>
+<div class="resume-organization">MSIT</div>
 <div class="resume-date">2017</div>
 </div>
 </div>
@@ -497,7 +497,7 @@ Korean Collegiate Programming Competition <strong>Silver Prize</strong> <i>(Team
 Military AI Contest(MAICON) <strong>Excellence Prize</strong>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|MND</div>
+<div class="resume-organization">MND</div>
 <div class="resume-date">2024</div>
 </div>
 </div>
@@ -508,7 +508,7 @@ Military AI Contest(MAICON) <strong>Excellence Prize</strong>
 Military Cyber Talpiot Hackathon <strong>Top Prize</strong>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|MND, MSIT</div>
+<div class="resume-organization">MND, MSIT</div>
 <div class="resume-date">2023</div>
 </div>
 </div>
@@ -520,7 +520,7 @@ Military Cyber Talpiot Hackathon <strong>Top Prize</strong>
 제4회 공군 창의·혁신 아이디어 공모 해커톤 <strong>장려상</strong>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|공군본부</div>
+<div class="resume-organization">공군본부</div>
 <div class="resume-date">Oct. 2022</div>
 </div>
 </div>

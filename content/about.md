@@ -199,7 +199,7 @@ KITRI 차세대 보안리더 양성 프로그램(Best of the Best) 5기 수료
 DEFCON CTF
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|DEFCON</div>
+<div class="resume-organization">DEFCON</div>
 <div class="resume-date">2026, 2024</div>
 </div>
 </div>
@@ -234,7 +234,7 @@ DEFCON CTF 32 Final, <strong>9위</strong> <i>(Team: Cold Fusion)</i>
 사이버공격방어대회(CCE)
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|국가정보원, NSR</div>
+<div class="resume-organization">국가정보원, NSR</div>
 <div class="resume-date">2024, 2023, 2022, 2021</div>
 </div>
 </div>
@@ -252,7 +252,7 @@ DEFCON CTF 32 Final, <strong>9위</strong> <i>(Team: Cold Fusion)</i>
 대한민국 화이트햇 콘테스트
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|국방부, 사이버작전사령부</div>
+<div class="resume-organization">국방부, 사이버작전사령부</div>
 <div class="resume-date">2024, 2022, 2021</div>
 </div>
 </div>
@@ -269,7 +269,7 @@ DEFCON CTF 32 Final, <strong>9위</strong> <i>(Team: Cold Fusion)</i>
 디지털 포렌식 챌린지(DFC)
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|한국정보보호학회</div>
+<div class="resume-organization">한국정보보호학회</div>
 <div class="resume-date">2022, 2021</div>
 </div>
 </div>
@@ -285,7 +285,7 @@ DEFCON CTF 32 Final, <strong>9위</strong> <i>(Team: Cold Fusion)</i>
 국방 사이버보안 경진대회 <strong>우수상(2위)</strong>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|국방부, 군사안보지원사령부</div>
+<div class="resume-organization">국방부, 군사안보지원사령부</div>
 <div class="resume-date">2022</div>
 </div>
 </div>
@@ -296,7 +296,7 @@ DEFCON CTF 32 Final, <strong>9위</strong> <i>(Team: Cold Fusion)</i>
 공군 사이버전사 경연대회 <strong>최우수상(1위)</strong>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|공군본부</div>
+<div class="resume-organization">공군본부</div>
 <div class="resume-date">2021</div>
 </div>
 </div>
@@ -307,7 +307,7 @@ DEFCON CTF 32 Final, <strong>9위</strong> <i>(Team: Cold Fusion)</i>
 암호분석경진대회 일반부 <strong>우수상</strong>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|국방암호기술특화연구센터</div>
+<div class="resume-organization">국방암호기술특화연구센터</div>
 <div class="resume-date">2020</div>
 </div>
 </div>
@@ -318,7 +318,7 @@ DEFCON CTF 32 Final, <strong>9위</strong> <i>(Team: Cold Fusion)</i>
 부채널분석경진대회 일반부 <strong>최우수상</strong>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|ETRI, NSR</div>
+<div class="resume-organization">ETRI, NSR</div>
 <div class="resume-date">2020</div>
 </div>
 </div>
@@ -329,7 +329,7 @@ DEFCON CTF 32 Final, <strong>9위</strong> <i>(Team: Cold Fusion)</i>
 국가암호공모전
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|KISA, NSR</div>
+<div class="resume-organization">KISA, NSR</div>
 <div class="resume-date">2015, 2014, 2013, 2012</div>
 </div>
 </div>
@@ -347,7 +347,7 @@ DEFCON CTF 32 Final, <strong>9위</strong> <i>(Team: Cold Fusion)</i>
 육군해킹방어대회 <strong>장려상</strong>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|육군본부</div>
+<div class="resume-organization">육군본부</div>
 <div class="resume-date">2015</div>
 </div>
 </div>
@@ -405,7 +405,7 @@ DEFCON CTF 32 Final, <strong>9위</strong> <i>(Team: Cold Fusion)</i>
 삼성 대학(원)생 프로그래밍 경진대회(SCPC)
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|삼성전자</div>
+<div class="resume-organization">삼성전자</div>
 <div class="resume-date">2023, 2017</div>
 </div>
 </div>
@@ -421,7 +421,7 @@ DEFCON CTF 32 Final, <strong>9위</strong> <i>(Team: Cold Fusion)</i>
 Woori 코딩 페스티벌 성인부 <strong>장려상(3위)</strong>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|우리FIS</div>
+<div class="resume-organization">우리FIS</div>
 <div class="resume-date">2023</div>
 </div>
 </div>
@@ -432,7 +432,7 @@ Woori 코딩 페스티벌 성인부 <strong>장려상(3위)</strong>
 현대모비스(MOBIS) 알고리즘 경진대회
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|현대모비스</div>
+<div class="resume-organization">현대모비스</div>
 <div class="resume-date">2022, 2021</div>
 </div>
 </div>
@@ -448,7 +448,7 @@ Woori 코딩 페스티벌 성인부 <strong>장려상(3위)</strong>
 군장병 코딩경진대회
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|국방오픈소스아카데미</div>
+<div class="resume-organization">국방오픈소스아카데미</div>
 <div class="resume-date">2022, 2020</div>
 </div>
 </div>
@@ -464,7 +464,7 @@ Woori 코딩 페스티벌 성인부 <strong>장려상(3위)</strong>
 브랜디 코딩대회 코드네임 B <strong>2등상</strong>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|BRANDI</div>
+<div class="resume-organization">BRANDI</div>
 <div class="resume-date">2020</div>
 </div>
 </div>
@@ -475,7 +475,7 @@ Woori 코딩 페스티벌 성인부 <strong>장려상(3위)</strong>
 이데일리 Coding Challenge 성인부 <strong>대상</strong>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|EDAILY</div>
+<div class="resume-organization">EDAILY</div>
 <div class="resume-date">2018</div>
 </div>
 </div>
@@ -486,7 +486,7 @@ Woori 코딩 페스티벌 성인부 <strong>장려상(3위)</strong>
 한국 대학생 프로그래밍 경시대회 <strong>은상</strong> <i>(Team: asdf)</i>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|과학기술정보통신부</div>
+<div class="resume-organization">과학기술정보통신부</div>
 <div class="resume-date">2017</div>
 </div>
 </div>
@@ -500,7 +500,7 @@ Woori 코딩 페스티벌 성인부 <strong>장려상(3위)</strong>
 MAICON 국방 AI 경진대회 <strong>우수상</strong>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|국방부</div>
+<div class="resume-organization">국방부</div>
 <div class="resume-date">2024</div>
 </div>
 </div>
@@ -511,7 +511,7 @@ MAICON 국방 AI 경진대회 <strong>우수상</strong>
 군 사이버보안 전문인력 양성 해커톤 <strong>최우수상(1위)</strong>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|국방부, 과학기술정보통신부</div>
+<div class="resume-organization">국방부, 과학기술정보통신부</div>
 <div class="resume-date">2023</div>
 </div>
 </div>
@@ -522,7 +522,7 @@ MAICON 국방 AI 경진대회 <strong>우수상</strong>
 공군 창의·혁신 아이디어 공모 해커톤 <strong>장려상</strong>
 </div>
 <div class="resume-appendix">
-<div class="resume-organization">|공군본부</div>
+<div class="resume-organization">공군본부</div>
 <div class="resume-date">2022</div>
 </div>
 </div>

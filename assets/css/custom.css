@@ -34,7 +34,16 @@
 
 .prose ul.resume-list > li.resume-item {
   padding-left: 0;
-  margin: 0 0 0.75em 0;
+  margin: 0 0 0.6em 0;
+}
+
+.prose li.resume-item > ul {
+  margin: 0.2em 0 0;
+  padding-left: 1.25em;
+}
+
+.prose li.resume-item > ul > li {
+  margin: 0.1em 0;
 }
 
 .prose li.resume-item ul li ul {
@@ -46,28 +55,42 @@
 .resume-row {
   display: flex;
   flex-wrap: wrap;
+  align-items: baseline;
   justify-content: space-between;
-  gap: 0 1em;
+  column-gap: 0.6em;
 }
 
 .resume-appendix {
   flex-grow: 1;
   display: flex;
   flex-wrap: wrap;
+  align-items: baseline;
   justify-content: space-between;
+  column-gap: 0.6em;
+}
+
+.resume-organization,
+.resume-date {
+  color: rgba(var(--color-neutral-500), 1);
 }
 
 .resume-organization {
-  margin: 0 10px 0 0;
-  color: rgba(var(--color-neutral-600), 1);
+  font-size: 0.875em;
+}
+
+.resume-organization:not(:empty)::before {
+  content: "|";
+  margin-right: 0.6em;
+  opacity: 0.5;
 }
 
 .resume-date {
   font-style: italic;
-  color: rgba(var(--color-neutral-500), 1);
+  white-space: nowrap;
 }
 
-.dark .resume-organization {
+.dark .resume-organization,
+.dark .resume-date {
   color: rgba(var(--color-neutral-400), 1);
 }
 
