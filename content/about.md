@@ -34,6 +34,9 @@ Infrastructure Team
 </div>
 <ul>
 <li><div>Software Engineer</div></li>
+<li><div>온콜 로테이션 및 장애 대응</div></li>
+<li><div>Python 버전 업그레이드 및 uv 전환</div></li>
+<li><div>사내 개발환경 운영</div></li>
 </ul>
 </li>
 </ul>

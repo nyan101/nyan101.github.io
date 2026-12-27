@@ -33,6 +33,9 @@ Infrastructure Team
 </div>
 <ul>
 <li><div>Software Engineer</div></li>
+<li><div>Production on-call rotation</div></li>
+<li><div>Python version upgrades and migration to uv</div></li>
+<li><div>Developer environment infrastructure</div></li>
 </ul>
 </li>
 </ul>
