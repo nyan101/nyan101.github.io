@@ -99,6 +99,12 @@
   content: "#";
 }
 
+/* Tighter list items than the Tailwind prose default (0.5em) */
+.article-content li {
+  margin-top: 0.3em;
+  margin-bottom: 0.3em;
+}
+
 /* Header logo: Blowfish defaults to max 5rem; keep it just above the site title's size */
 header img.logo {
   max-height: 2rem;
