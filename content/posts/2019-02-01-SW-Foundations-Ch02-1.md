@@ -6,7 +6,6 @@ url: "/blog/SW-Foundations-Ch02-1/"
 categories: ["자습"]
 tags: ["Coq", "Software Foundations"]
 series: ["Coq 입문"]
-series_order: 6
 math: true
 ---
 이제 Coq를 이용해 간단한 증명을 직접 작성해보자.

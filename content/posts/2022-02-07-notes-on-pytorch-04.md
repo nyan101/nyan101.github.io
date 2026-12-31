@@ -6,7 +6,6 @@ url: "/blog/notes-on-pytorch-04/"
 categories: ["자습"]
 tags: ["전산", "개발"]
 series: ["PyTorch"]
-series_order: 4
 math: true
 ---
 굉장히 오랜만에 이어지는 포스팅이다... ~~핑거스냅에 당해서 블립(blip) 당함~~

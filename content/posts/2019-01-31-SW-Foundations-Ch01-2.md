@@ -6,7 +6,6 @@ url: "/blog/SW-Foundations-Ch01-2/"
 categories: ["자습"]
 tags: ["Coq", "Software Foundations"]
 series: ["Coq 입문"]
-series_order: 5
 math: true
 ---
 ## Define Numbers

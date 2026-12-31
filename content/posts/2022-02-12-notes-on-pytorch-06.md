@@ -6,7 +6,6 @@ url: "/blog/notes-on-pytorch-06/"
 categories: ["자습"]
 tags: ["전산", "개발"]
 series: ["PyTorch"]
-series_order: 6
 math: true
 ---
 ## 학습 진행상황 기록하기

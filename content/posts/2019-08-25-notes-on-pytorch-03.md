@@ -6,7 +6,6 @@ url: "/blog/notes-on-pytorch-03/"
 categories: ["자습"]
 tags: ["전산", "개발"]
 series: ["PyTorch"]
-series_order: 3
 math: true
 ---
 ## 예제 dataset 가져오기

@@ -6,7 +6,6 @@ url: "/blog/SW-Foundations-Ch03-1/"
 categories: ["자습"]
 tags: ["Coq", "Software Foundations"]
 series: ["Coq 입문"]
-series_order: 8
 math: true
 ---
 본 챕터에서는 Structured Data, 그중에서도 List에 대해 다룬다.

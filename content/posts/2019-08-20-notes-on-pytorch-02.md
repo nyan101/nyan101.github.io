@@ -6,7 +6,6 @@ url: "/blog/notes-on-pytorch-02/"
 categories: ["자습"]
 tags: ["전산", "개발"]
 series: ["PyTorch"]
-series_order: 2
 math: true
 ---
 ## 학습의 각 단계를 추상화하기

@@ -2,6 +2,7 @@
      https://github.com/nunocoracao/blowfish/blob/v3.8.0/layouts/partials/series/series_base.html
      - no "Part N:" prefix (titles already carry their order)
      - the current post is shown by its title in bold instead of "this article"
+     - posts are sorted by date, so series_order is not needed
 */}}
 {{ if .Params.series }}
   <summary
@@ -10,7 +11,7 @@
     {{ i18n "article.part_of_series" }}
   </summary>
   {{ $seriesName := strings.ToLower (index .Params.series 0) }}
-  {{ range $post := sort (index .Site.Taxonomies.series $seriesName) "Params.series_order" }}
+  {{ range $post := sort (index .Site.Taxonomies.series $seriesName) "Date" }}
     {{ if eq $post.Permalink $.Page.Permalink }}
       <div
         class="py-1 border-dotted border-neutral-300 border-s-1 -ms-5 ps-5 dark:border-neutral-600">

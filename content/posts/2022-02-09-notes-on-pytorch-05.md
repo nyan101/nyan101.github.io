@@ -6,7 +6,6 @@ url: "/blog/notes-on-pytorch-05/"
 categories: ["자습"]
 tags: ["전산", "개발"]
 series: ["PyTorch"]
-series_order: 5
 math: true
 ---
 ## 자체 Dataset 클래스의 필요성

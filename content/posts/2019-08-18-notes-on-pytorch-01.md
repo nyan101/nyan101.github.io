@@ -6,7 +6,6 @@ url: "/blog/notes-on-pytorch-01/"
 categories: ["자습"]
 tags: ["전산", "개발"]
 series: ["PyTorch"]
-series_order: 1
 math: true
 ---
 요새는 뭘 찾아봐도 딥러닝이 나온다..
