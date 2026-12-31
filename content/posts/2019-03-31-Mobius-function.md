@@ -4,7 +4,7 @@ date: 2019-03-31T21:38:49+09:00
 slug: "Mobius-function"
 url: "/blog/Mobius-function/"
 categories: ["전산"]
-tags: ["전산", "수학"]
+tags: ["수학"]
 math: true
 ---
 얼마 전 코드포스에서 [흥미로운 문제](http://codeforces.com/contest/1139/problem/D)를 접했다. 대회 당시에는 풀지 못했는데, 에디토리얼을 읽어보던 중 뫼비우스 함수(Möbius function)에 대한 언급이 있어 이에 대해 좀더 자세히 알아보았다.

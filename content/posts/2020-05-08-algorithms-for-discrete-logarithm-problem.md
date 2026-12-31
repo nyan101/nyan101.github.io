@@ -4,7 +4,7 @@ date: 2020-05-08T16:36:14+09:00
 slug: "algorithms-for-discrete-logarithm-problem"
 url: "/blog/algorithms-for-discrete-logarithm-problem/"
 categories: ["전산"]
-tags: ["전산", "수학"]
+tags: ["수학"]
 math: true
 ---
 암호학, 특히 공개키 기반 암호시스템은 주로 1)소인수분해 문제 혹은 2)이산 로그 문제를 기반으로 설계되는 경우가 많다. 그중 이산 로그 문제와 이를 해결하는 알고리즘에 대해 알아보자. 예시로 든 코드는 기본적으로 파이썬 문법을 따라 작성했으며 가독성을 위해 다음과 같은 부분을 수정했다.

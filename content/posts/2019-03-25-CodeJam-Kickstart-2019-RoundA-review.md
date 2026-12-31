@@ -4,7 +4,7 @@ date: 2019-03-25T16:37:11+09:00
 slug: "CodeJam-Kickstart-2019-RoundA-review"
 url: "/blog/CodeJam-Kickstart-2019-RoundA-review/"
 categories: ["근황"]
-tags: ["대회"]
+tags: ["대회", "PS"]
 math: true
 ---
 코드잼이 새로운 시스템으로 바뀌었다. 사실 메인 코드잼에선 작년에 도입된 시스템이 올해 킥스타트까지 적용된 거라고 하는데 작년 코드잼은 ~~국방부 전직퀘스트를 해야 했어서~~ 개인적인 사정으로 참가를 못했으니 이번이 새로운 시스템을 경험하는 첫 대회였다.

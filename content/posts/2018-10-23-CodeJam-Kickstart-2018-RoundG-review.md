@@ -4,7 +4,7 @@ date: 2018-10-23T23:56:03+09:00
 slug: "CodeJam-Kickstart-2018-RoundG-review"
 url: "/blog/CodeJam-Kickstart-2018-RoundG-review/"
 categories: ["근황"]
-tags: ["대회"]
+tags: ["대회", "PS"]
 ---
 어째 코드잼 관련 글만 계속 올라오는 것 같다.. 여튼 이틀 전 Code Jam Kickstart Round G가 있길래 참가했다. 일요일 오후 10시라는 시간대가 조금 걸렸지만 **월요일 연차휴가**라는 사실에 힘입어 대회를 치르기로 했다.
 

@@ -4,7 +4,7 @@ date: 2017-08-05T00:00:01+09:00
 slug: "primality-test-Turing-Machine"
 url: "/blog/primality-test-Turing-Machine/"
 categories: ["전산"]
-tags: ["전산"]
+tags: ["계산이론"]
 math: true
 images: ["/assets/images/2017/08/TM_pre.png"]
 ---

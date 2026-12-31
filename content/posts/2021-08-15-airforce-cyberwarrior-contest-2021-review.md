@@ -4,7 +4,7 @@ date: 2021-08-15T23:57:12+09:00
 slug: "airforce-cyberwarrior-contest-2021-review"
 url: "/blog/airforce-cyberwarrior-contest-2021-review/"
 categories: ["근황"]
-tags: ["대회"]
+tags: ["대회", "CTF"]
 math: true
 ---
 ~~8월의 반이 지나서야 쓰는 2021년도 첫글.~~  올해도 코드잼은 했고(티셔츠 배송은 아직 안 옴), 다음달이면 SCPC 본선도 있긴 하지만 올해 글이 너무 없는거같아서 일단 하나 써보기로 했다.

@@ -4,7 +4,7 @@ date: 2018-08-03T20:24:03+09:00
 slug: "CodeJam-Kickstart-2018-RoundD-review"
 url: "/blog/CodeJam-Kickstart-2018-RoundD-review/"
 categories: ["근황"]
-tags: ["대회"]
+tags: ["대회", "PS"]
 ---
 공식적으로 전직(...)을 했지만 가능한 한 PS대회는 계속 나가보고 싶었다. SCPC나 UCPC는 이제 대학생이 아니라 참가를 못했지만, 지난 주말에 Code Jam Kickstart Round D가 있어 여기 참가해볼 수 있었다. 코드잼 킥스타트에 대한 설명은 [Round C 후기](/blog/CodeJam-Kickstart-2018-RoundC-review/)에서 한번 작성한 바 있으니 이 글에서는 생략했다.
 

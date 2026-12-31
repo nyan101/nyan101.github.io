@@ -4,7 +4,7 @@ date: 2023-12-30T20:19:31+09:00
 slug: "CTF-contests-in-2023-review"
 url: "/blog/CTF-contests-in-2023-review/"
 categories: ["근황"]
-tags: ["대회"]
+tags: ["대회", "CTF"]
 series: ["연말 후기"]
 math: true
 ---

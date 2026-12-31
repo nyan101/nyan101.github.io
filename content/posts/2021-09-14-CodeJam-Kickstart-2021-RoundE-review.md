@@ -4,7 +4,7 @@ date: 2021-09-14T20:51:38+09:00
 slug: "CodeJam-Kickstart-2021-RoundE-review"
 url: "/blog/CodeJam-Kickstart-2021-RoundE-review/"
 categories: ["근황"]
-tags: ["대회"]
+tags: ["대회", "PS"]
 math: true
 ---
 **TL;DR : 전세계 단위에서 한 자리 등수(8등) 찍어봄**

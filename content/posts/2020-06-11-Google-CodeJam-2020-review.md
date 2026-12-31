@@ -4,7 +4,7 @@ date: 2020-06-11T00:09:32+09:00
 slug: "Google-CodeJam-2020-review"
 url: "/blog/Google-CodeJam-2020-review/"
 categories: ["근황"]
-tags: ["대회"]
+tags: ["대회", "PS"]
 math: true
 ---
 **TL;DR : 올해도 티셔츠 받음**

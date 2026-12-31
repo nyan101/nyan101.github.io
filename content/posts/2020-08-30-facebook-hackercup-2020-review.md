@@ -4,7 +4,7 @@ date: 2020-08-30T20:35:19+09:00
 slug: "facebook-hackercup-2020-review"
 url: "/blog/facebook-hackercup-2020-review/"
 categories: ["근황"]
-tags: ["대회"]
+tags: ["대회", "PS"]
 math: true
 ---
 **TL;DR : 이번엔 티셔츠 받음**

@@ -4,7 +4,7 @@ date: 2023-12-31T00:37:02+09:00
 slug: "others-in-2023-review"
 url: "/blog/others-in-2023-review/"
 categories: ["근황"]
-tags: ["대회"]
+tags: ["자격증"]
 series: ["연말 후기"]
 math: true
 ---

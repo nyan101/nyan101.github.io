@@ -4,7 +4,7 @@ date: 2019-07-14T16:09:22+09:00
 slug: "facebook-hackercup-2019-review"
 url: "/blog/facebook-hackercup-2019-review/"
 categories: ["근황"]
-tags: ["대회"]
+tags: ["대회", "PS"]
 math: true
 ---
 **TL;DR : 아무래도 페이스북 티셔츠와는 연이 없는 모양이다(...)**

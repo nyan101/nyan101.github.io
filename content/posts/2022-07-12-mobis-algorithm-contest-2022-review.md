@@ -4,7 +4,7 @@ date: 2022-07-17T13:52:12+09:00
 slug: "mobis-algorithm-contest-2022-review"
 url: "/blog/mobis-algorithm-contest-2022-review/"
 categories: ["근황"]
-tags: ["대회"]
+tags: ["대회", "PS"]
 math: true
 ---
 **TL;DR : 상금 500만원 감사합니다 >_<**

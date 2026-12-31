@@ -4,7 +4,7 @@ date: 2018-05-27T00:00:01+09:00
 slug: "CodeJam-Kickstart-2018-RoundC-review"
 url: "/blog/CodeJam-Kickstart-2018-RoundC-review/"
 categories: ["근황"]
-tags: ["대회"]
+tags: ["대회", "PS"]
 ---
 한동안 개인 사정으로 인해 다른 일을 할 수 없어 Google Code Jam 본대회 Qualification Round를 불참했는데, 마침 오늘 Code Jam Kickstart 가 있길래 참가해봤다. 
 

@@ -4,7 +4,7 @@ date: 2026-12-31T18:01:08+09:00
 slug: "everything-in-2026-review"
 url: "/blog/everything-in-2026-review/"
 categories: ["근황"]
-tags: []
+tags: ["대회", "CTF"]
 series: ["연말 후기"]
 math: true
 ---

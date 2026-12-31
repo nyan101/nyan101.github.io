@@ -4,7 +4,7 @@ date: 2020-05-27T01:25:33+09:00
 slug: "algorithms-for-integer-factorization"
 url: "/blog/algorithms-for-integer-factorization/"
 categories: ["전산"]
-tags: ["전산", "수학"]
+tags: ["수학"]
 math: true
 ---
 [지난번 글](https://nyan101.github.io/blog/algorithms-for-discrete-logarithm-problem)에서는 이산 로그 문제에 대해 다뤘으니 이번에는 소인수분해 문제를 해결하는 알고리즘에 대해 알아보자. 코드는 이전과 마찬가지로 아래와 같은 수정이 들어간 파이썬 문법을 따랐다. 

@@ -4,7 +4,7 @@ date: 2023-06-06T03:22:54+09:00
 slug: "farewell-codejam"
 url: "/blog/farewell-codejam/"
 categories: ["근황"]
-tags: ["대회"]
+tags: ["대회", "PS"]
 math: true
 ---
 매년 참가해오던 [구글 코드잼](https://codingcompetitions.withgoogle.com/codejam)이 올해를 끝으로 더 이상 운영되지 않는다는 공지를 내걸었다.

@@ -4,7 +4,7 @@ date: 2021-11-01T12:56:49+09:00
 slug: "PS-contests-in-2021-review"
 url: "/blog/PS-contests-in-2021-review/"
 categories: ["근황"]
-tags: ["대회"]
+tags: ["대회", "PS"]
 series: ["연말 후기"]
 math: true
 ---

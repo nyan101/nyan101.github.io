@@ -4,7 +4,7 @@ date: 2024-12-31T11:58:42+09:00
 slug: "contests-in-2024-review"
 url: "/blog/contests-in-2024-review/"
 categories: ["근황"]
-tags: ["대회"]
+tags: ["대회", "PS", "CTF"]
 series: ["연말 후기"]
 math: true
 ---

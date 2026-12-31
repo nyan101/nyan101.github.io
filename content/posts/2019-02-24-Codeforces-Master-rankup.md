@@ -4,7 +4,7 @@ date: 2019-02-24T18:45:11+09:00
 slug: "Codeforces-Master-rankup"
 url: "/blog/Codeforces-Master-rankup/"
 categories: ["근황"]
-tags: ["대회", "Codeforces"]
+tags: ["대회", "PS", "Codeforces"]
 ---
 코드포스(http://codeforces.com/) <span style="font-weight:bold;color:#FF8C00 !important">Master</span> 등급(a.k.a. 오렌지)을 달성했다. 그전까지 <span style="font-weight:bold;color:#a0a !important">Candidate Master</span>에서 거의 2년간 머무르다가 올해 들어 적극적으로 대회를 참가하기 시작했고, 그 덕분인지 최근 한 달(1.22 ~ 2.24) 동안 rating +241이라는 나름 의미있는 성과를 거두면서 승급에 성공했다. ~~이제 박제해야지~~
 

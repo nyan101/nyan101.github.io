@@ -4,7 +4,7 @@ date: 2018-11-07T21:56:05+09:00
 slug: "edaily-Coding-Challenge-2018-review"
 url: "/blog/edaily-Coding-Challenge-2018-review/"
 categories: ["근황"]
-tags: ["대회"]
+tags: ["대회", "PS"]
 ---
 동아리 톡방에서 이데일리 코딩대회에 대한 소식을 들었다. 학부를 졸업했지만 아직 대학원생은 아니라는 애매한 신분 때문에 대부분의 대회를 참가하지 못했었는데, 이번 대회는 청소년부/성인부로만 나뉘어져 있어 참가신청을 할 수 있었다.
 

@@ -4,7 +4,7 @@ date: 2018-08-05T05:12:07+09:00
 slug: "facebook-hackercup-2018-review"
 url: "/blog/facebook-hackercup-2018-review/"
 categories: ["근황"]
-tags: ["대회"]
+tags: ["대회", "PS"]
 ---
 **TL;DR : 로컬의 문제점을 깨닫지 못하고 폭사(...)**
 

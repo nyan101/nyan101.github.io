@@ -4,7 +4,7 @@ date: 2019-06-11T20:55:07+09:00
 slug: "Google-CodeJam-2019-review"
 url: "/blog/Google-CodeJam-2019-review/"
 categories: ["근황"]
-tags: ["대회"]
+tags: ["대회", "PS"]
 math: true
 ---
 **TL;DR : 코드잼 티셔츠 받음**

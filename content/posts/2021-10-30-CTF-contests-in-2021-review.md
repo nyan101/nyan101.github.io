@@ -4,7 +4,7 @@ date: 2021-10-30T18:40:29+09:00
 slug: "CTF-contests-in-2021-review"
 url: "/blog/CTF-contests-in-2021-review/"
 categories: ["근황"]
-tags: ["대회"]
+tags: ["대회", "CTF"]
 series: ["연말 후기"]
 math: true
 ---

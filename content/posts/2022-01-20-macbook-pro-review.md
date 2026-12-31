@@ -4,7 +4,7 @@ date: 2022-01-20T19:05:22+09:00
 slug: "macbook-pro-review"
 url: "/blog/macbook-pro-review/"
 categories: ["근황"]
-tags: ["대회"]
+tags: ["대회", "PS"]
 math: true
 ---
 예전 소멤(Samsung Software Membership)에서 받은 삼성 노트북9를 쓴 지도 벌써 만 4년이 지났다. 요새는 노트북에 키보스, 마우스, 모니터까지 따로 연결해 거의 노트북을 데탑처럼 쓰고 있다보니, 이참에 데스크탑 PC를 하나 구입할까 고민하던 중 [소프티어(Softeer)](https://softeer.ai/)에서 모의대회를 연다는 소식을 접했다.

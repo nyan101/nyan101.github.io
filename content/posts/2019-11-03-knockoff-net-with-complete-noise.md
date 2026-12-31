@@ -4,7 +4,7 @@ date: 2019-11-03T11:12:33+09:00
 slug: "knockoff-net-with-complete-noise"
 url: "/blog/knockoff-net-with-complete-noise/"
 categories: ["자습"]
-tags: ["전산", "개발"]
+tags: ["ML"]
 math: true
 ---
 ## 발상: Knockoff Nets

@@ -4,7 +4,7 @@ date: 2023-12-30T22:18:47+09:00
 slug: "PS-contests-in-2023-review"
 url: "/blog/PS-contests-in-2023-review/"
 categories: ["근황"]
-tags: ["대회"]
+tags: ["대회", "PS"]
 series: ["연말 후기"]
 math: true
 ---

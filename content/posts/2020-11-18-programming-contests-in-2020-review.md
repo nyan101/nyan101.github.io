@@ -4,7 +4,7 @@ date: 2020-11-18T20:09:32+09:00
 slug: "programming-contests-in-2020-review"
 url: "/blog/programming-contests-in-2020-review/"
 categories: ["근황"]
-tags: ["대회"]
+tags: ["대회", "PS", "CTF"]
 series: ["연말 후기"]
 math: true
 ---

@@ -4,7 +4,7 @@ date: 2019-04-19T12:34:51+09:00
 slug: "thoughts-on-model-answers-in-coding"
 url: "/blog/thoughts-on-model-answers-in-coding/"
 categories: ["잡담"]
-tags: ["잡담"]
+tags: ["PS"]
 math: true
 ---
 \* 개인 페이스북 타임라인에 썼던 내용을 다듬어 업로드한 글입니다.

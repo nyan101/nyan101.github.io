@@ -4,7 +4,7 @@ date: 2019-08-25T16:39:46+09:00
 slug: "notes-on-pytorch-03"
 url: "/blog/notes-on-pytorch-03/"
 categories: ["자습"]
-tags: ["전산", "개발"]
+tags: ["ML", "PyTorch"]
 series: ["PyTorch"]
 math: true
 ---
