@@ -116,7 +116,3 @@ math: true
 
 ![](/assets/images/2023/12/scpc-award-02.jpg)
 {{< /image-row >}}
-
-
----
-

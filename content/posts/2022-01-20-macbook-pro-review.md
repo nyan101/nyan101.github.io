@@ -34,5 +34,3 @@ math: true
 p.s. 이제 스타벅스 갈 수 있다(혹시 몰라서 애플케어+도 결제했다)
 
 ![](/assets/images/2022/01/softeer-macbook-cafe.jpg)
-
----

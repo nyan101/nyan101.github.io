@@ -88,6 +88,3 @@ math: true
 대회를 마친 다음주, COEX에서 시상식과 함께 군 사이버전문인력 양성 세미나가 진행되었다.
 
 ![](/assets/images/2023/12/cybertalpiot-04.jpg)
-
----
-

@@ -216,5 +216,3 @@ for epoch in range(100000):
 
 ![](/assets/images/2019/08/pytorch-02-poly-result.png)
 {width="100%"}
-
----

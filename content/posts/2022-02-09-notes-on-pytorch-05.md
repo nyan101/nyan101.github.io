@@ -144,8 +144,3 @@ dataloaders_dict = {'train' : train_dataloader, 'val' : val_dataloader}
 ```
 
 간단한 경우는 `torchvision.datasets.ImageFolder()`를, 데이터에 복잡한 전처리나 추가적인 작업이 필요한 경우 `torch.data.Dataset` 클래스를 직접 만들어 사용하는 것이 좋다.
-
- 
-
----
-

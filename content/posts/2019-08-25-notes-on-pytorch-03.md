@@ -231,5 +231,3 @@ test accuracy : 9725/10000 (97.25%)
 
 
 MNIST 데이터 특성상 이번에는 전체 training 데이터를사용한 1 epoch 학습으로도 상당한 정확도를 얻을 수 있었지만, 일반적으로 training 데이터를 전부 학습에 사용하면 과적합(overfitting) 문제가 발생하기 쉽다. 이를 피하기 위해 데이터를 training set / test set의 2종류 대신 training / validating set / test set의 3종류로 분리하는 방법이 잘 알려져 있으며, 이밖에 dropout layer나 data segmentation 등 다양한 기법이 존재한다.
-
----

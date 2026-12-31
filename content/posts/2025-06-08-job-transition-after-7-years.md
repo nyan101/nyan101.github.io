@@ -137,5 +137,3 @@ Practical Interview를 진행한 같은 날 Engineering Value Interview와 Hirin
 올해부터 화이트햇 스쿨[^3]에서 멘토로 활동하고 있다. 나 스스로가 BoB 수료생이기도 하고 작년 DEFCON 출전도 BoB에서의 연이 이어져서 달성할 수 있었던 만큼, 멘토로 활동하면서 후배 멘티들에게도 좋은 영향을 끼칠 수 있도록 노력중이다. 전역 직후 새직장 온보딩과 기간이 맞물려 약간 바빠지긴 했지만 끝까지 좋은 결과로 이어지면 좋겠다.
 
 [^3]: KITRI에서 BoB와 함께 운영하는 정보보안 인재양성 프로그램으로 [공식 홈페이지](https://whitehatschool.kr/home/kor/main.do)에서 자세한 내용을 확인할 수 있다.
-
----
