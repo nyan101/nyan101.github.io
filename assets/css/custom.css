@@ -121,8 +121,10 @@ header img.logo {
   margin: 2em auto;
 }
 
+/* Widths follow each image's aspect ratio (--ratio, set in render-image.html) so heights match;
+   the factor keeps the flex-grow sum above 1 */
 .image-row figure {
-  flex: 1 1 0;
+  flex: calc(var(--ratio, 1) * 100) 1 0;
   margin: 0;
 }
 

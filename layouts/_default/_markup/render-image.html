@@ -4,6 +4,8 @@
      - Markdown attributes {width="80%"} / {style="..."} on a standalone image
        size its <figure>, and the image fills that width; without {width},
        params.imageDefaultWidth is used
+     - each <figure> of a local image carries its aspect ratio as --ratio, which
+       .image-row uses to give side-by-side images the same height
 */}}
 {{- define "RenderImageSimple" -}}
   {{- $imgObj := .imgObj -}}
@@ -98,6 +100,12 @@
 
 {{- if not $isRemote -}}
   {{- $resource = or ($.Page.Resources.GetMatch $urlStr) (resources.Get $urlStr) -}}
+  {{- $file := path.Join "static" $url.Path -}}
+  {{- if and (in (slice ".jpg" ".jpeg" ".png" ".gif" ".webp") (path.Ext $file | lower)) (fileExists $file) -}}
+    {{- with images.Config $file -}}
+      {{- $figStyle = printf "--ratio:%.4f;%s" (div (float .Width) .Height) $figStyle -}}
+    {{- end -}}
+  {{- end -}}
 {{- end -}}
 
 
