@@ -52,6 +52,7 @@ disqusShortname = "nyan101-github-io"
   showTableOfContents = true
   showTaxonomies = true
   showCategories = true
+  showCategoriesInSecondaryColor = true
   showTags = true
   showWordCount = false
   showComments = true
