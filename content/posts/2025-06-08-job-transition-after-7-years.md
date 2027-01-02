@@ -4,7 +4,7 @@ date: 2025-06-08T01:26:23+09:00
 slug: "job-transition-after-7-years"
 url: "/blog/job-transition-after-7-years/"
 categories: ["근황"]
-tags: ["이직"]
+tags: ["회사", "이직"]
 math: true
 ---
 계속 "이직 후기 써야지..." 라고 생각만 하고 미루다가 결국 이직 1주차가 지난 지금에서야 작성하는 후기(?)
