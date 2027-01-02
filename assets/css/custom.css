@@ -175,3 +175,18 @@ header img.logo {
 .dark .term-row__desc {
   color: rgba(var(--color-neutral-300), 1);
 }
+
+/* Tag list with inline posts; see layouts/tags/terms.html */
+.tag-filter a[aria-current],
+.tag-filter a[aria-current] span {
+  color: rgba(var(--color-neutral), 1);
+}
+
+.tag-filter a[aria-current] {
+  border-color: rgba(var(--color-primary-600), 1);
+  background-color: rgba(var(--color-primary-600), 1);
+}
+
+.tag-posts__item {
+  margin-top: 2.5rem;
+}

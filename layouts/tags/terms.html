@@ -1,0 +1,78 @@
+{{/* Tag list that shows the selected tag's posts below it, without leaving the
+     page. All tagged posts are rendered hidden and the script reveals the
+     matching ones; the selection is kept in the URL hash (/tag/#ps).
+     Without JavaScript the tags are plain links to their own pages. */}}
+{{ define "main" }}
+  <header class="mt-5">
+    <h1 class="mt-5 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
+  </header>
+
+  <section id="tag-filter" class="tag-filter mt-6 flex max-w-prose flex-wrap gap-2">
+    {{ range .Data.Terms }}
+      {{ partial "term-link/text.html" . }}
+    {{ end }}
+  </section>
+
+  {{ $tagged := where site.RegularPages "Params.tags" "ne" nil }}
+  <section id="tag-posts" class="tag-posts w-full" hidden>
+    {{ range $tagged.GroupByDate "2006" }}
+      <div class="tag-posts__year">
+        <h2 class="mt-12 text-2xl font-bold text-neutral-700 dark:text-neutral-300">{{ .Key }}</h2>
+        {{ range .Pages }}
+          {{ $tags := slice }}
+          {{ range .GetTerms "tags" }}{{ $tags = $tags | append .RelPermalink }}{{ end }}
+          <div class="tag-posts__item" data-tags="{{ delimit $tags " " }}">
+            {{ partial "article-link/simple.html" . }}
+          </div>
+        {{ end }}
+      </div>
+    {{ end }}
+  </section>
+
+  <script>
+    (() => {
+      const links = [...document.querySelectorAll("#tag-filter a")];
+      const list = document.getElementById("tag-posts");
+      const years = [...list.querySelectorAll(".tag-posts__year")];
+      const path = (link) => link.getAttribute("href");
+      // "/tag/ps/" -> "ps", still percent-encoded
+      const slug = (link) => path(link).split("/").filter(Boolean).pop();
+
+      const show = (selected) => {
+        links.forEach((link) => {
+          if (link === selected) link.setAttribute("aria-current", "true");
+          else link.removeAttribute("aria-current");
+        });
+        years.forEach((year) => {
+          let any = false;
+          year.querySelectorAll(".tag-posts__item").forEach((item) => {
+            const match = !!selected && item.dataset.tags.split(" ").includes(path(selected));
+            item.hidden = !match;
+            any ||= match;
+          });
+          year.hidden = !any;
+        });
+        list.hidden = !selected;
+      };
+
+      const showFromHash = () => {
+        const hash = location.hash.slice(1);
+        show(links.find((link) => hash && slug(link).toLowerCase() === hash.toLowerCase()));
+      };
+
+      links.forEach((link) =>
+        link.addEventListener("click", (event) => {
+          // Leave open-in-new-tab clicks alone
+          if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          const selected = link.hasAttribute("aria-current") ? undefined : link;
+          // replaceState: Back leaves the page instead of stepping through tags
+          history.replaceState(null, "", selected ? "#" + slug(selected) : location.pathname);
+          show(selected);
+        }),
+      );
+      window.addEventListener("hashchange", showFromHash);
+      showFromHash();
+    })();
+  </script>
+{{ end }}
