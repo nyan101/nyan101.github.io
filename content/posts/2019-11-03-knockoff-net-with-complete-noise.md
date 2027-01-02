@@ -3,7 +3,7 @@ title: "[ML] Knockoff Net: 랜덤한 입력으로 다른 모델을 모방할 수
 date: 2019-11-03T11:12:33+09:00
 slug: "knockoff-net-with-complete-noise"
 url: "/blog/knockoff-net-with-complete-noise/"
-categories: ["자습"]
+categories: ["노트"]
 tags: ["ML"]
 math: true
 ---
